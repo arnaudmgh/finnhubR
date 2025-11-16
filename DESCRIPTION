@@ -1,0 +1,20 @@
+Package: finnhubR
+Title: R Client for Finnhub Stock API
+Version: 0.1.0
+Authors@R: 
+    person("Arnaud", "Developer", , "arnaud@example.com", role = c("aut", "cre"))
+Description: Provides a comprehensive R interface to the Finnhub Stock API.
+    Access real-time stock market data, company fundamentals, financial statements,
+    news, and other market data through the Finnhub API.
+License: Apache License (>= 2)
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Imports:
+    R6,
+    httr,
+    jsonlite
+Suggests:
+    testthat (>= 3.0.0)
+URL: https://finnhub.io/docs/api
+BugReports: https://github.com/finnhub/finnhubR/issues
